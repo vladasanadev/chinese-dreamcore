@@ -1,0 +1,49 @@
+{
+  "name": "chinese-dreamcore",
+  "version": "1.0.0",
+  "description": "中式梦核 · Chinese dreamcore filter: turn ordinary photos and clips into foggy, neon-lit memories of the year 2000 (looks learned from a moodboard, LUT export, learn your own look), plus a Claude skill and a 'fake memory 0 → 100' reel builder. Runs locally.",
+  "bin": {
+    "chinese-dreamcore": "bin/cli.js",
+    "dreamcore": "bin/cli.js"
+  },
+  "files": [
+    "bin/cli.js",
+    "skills/chinese-dreamcore/",
+    "!skills/chinese-dreamcore/.venv",
+    "!skills/chinese-dreamcore/LOCAL.md",
+    "!skills/chinese-dreamcore/references/reference-reel.md",
+    "!skills/chinese-dreamcore/assets/fonts/*.ttf",
+    "!**/__pycache__",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dreamcore",
+    "chinese-dreamcore",
+    "中式梦核",
+    "liminal",
+    "nostalgia",
+    "y2k",
+    "retro-futurism",
+    "photo-filter",
+    "color-grading",
+    "lut",
+    "film-look",
+    "agent-skills",
+    "claude-code",
+    "claude-skill",
+    "reels",
+    "tiktok"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vladasanadev/chinese-dreamcore.git"
+  },
+  "homepage": "https://github.com/vladasanadev/chinese-dreamcore#readme",
+  "bugs": "https://github.com/vladasanadev/chinese-dreamcore/issues",
+  "author": "vladasanadev",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

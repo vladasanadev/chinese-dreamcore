@@ -1,0 +1,20 @@
+{
+  "base": "memory",
+  "name": "ccd",
+  "label": "ccd camera",
+  "about": "early-2000s point-and-shoot: blown highlights, punchy colour, JPEG crunch; add --stamp \"03 08 '01\"",
+  "expo": 0.18,
+  "soft": {
+    "focus": 0.2,
+    "mist": 0.14
+  },
+  "sat": 1.05,
+  "bloom": {
+    "amount": 0.4
+  },
+  "digicam": 0.55,
+  "grain": {
+    "amount": 0.018
+  },
+  "vignette": 0.1
+}

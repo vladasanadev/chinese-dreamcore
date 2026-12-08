@@ -1,0 +1,108 @@
+{
+  "name": "memory",
+  "label": "memory",
+  "about": "daylight memory (v1): warm, glowing, faded pastel afternoon, cream highlights, teal blacks",
+  "expo": 0.12,
+  "soft": {
+    "focus": 0.45,
+    "mist": 0.3
+  },
+  "palette": {
+    "shift": [
+      -10,
+      -6,
+      0,
+      20,
+      25,
+      15,
+      0,
+      -5,
+      -10,
+      20,
+      10,
+      -5
+    ],
+    "sat": [
+      0.9,
+      0.95,
+      0.9,
+      0.7,
+      0.7,
+      0.75,
+      0.85,
+      0.85,
+      0.8,
+      0.75,
+      0.85,
+      0.9
+    ]
+  },
+  "sat": 0.86,
+  "zones": {
+    "shadow": [
+      -0.01,
+      0.01,
+      0.01
+    ],
+    "mid": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "high": [
+      0.015,
+      0.005,
+      -0.025
+    ]
+  },
+  "floor": [
+    0.06,
+    0.09,
+    0.09
+  ],
+  "ceiling": [
+    1.0,
+    0.965,
+    0.915
+  ],
+  "fog": {
+    "color": [
+      1.0,
+      0.94,
+      0.9
+    ],
+    "amount": 0.07,
+    "top": 0.7,
+    "glow": 0.12
+  },
+  "bloom": {
+    "thr": 0.56,
+    "amount": 0.6,
+    "keep_hue": 0.3,
+    "tint": [
+      1.0,
+      0.84,
+      0.72
+    ],
+    "radius": [
+      0.012,
+      0.05
+    ]
+  },
+  "halation": {
+    "thr": 0.88,
+    "amount": 0.15,
+    "color": [
+      1.0,
+      0.45,
+      0.25
+    ]
+  },
+  "vignette": 0.16,
+  "grain": {
+    "amount": 0.022,
+    "chroma": 0.15,
+    "shadows": 0.8
+  },
+  "ca": 1.6
+}

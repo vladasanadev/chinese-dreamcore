@@ -1,0 +1,20 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv
+.cache/
+out/
+work/
+*.tgz
+# personal, stays on the owner's machine
+skills/chinese-dreamcore/LOCAL.md
+skills/chinese-dreamcore/references/reference-reel.md
+# fonts are not redistributed: drop your own .ttf in assets/fonts/
+skills/chinese-dreamcore/assets/fonts/*.ttf
+skills/chinese-dreamcore/assets/fonts/*.otf
+# footage and renders stay local
+*.mov
+*.mp4
+*.m4a
+*.wav
